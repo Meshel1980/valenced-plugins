@@ -3,5 +3,24 @@
   "name": "Meshel1980 Plugins",
   "description": "Plugins by Meshel1980",
   "icon": "CrownIcon",
-  "plugins": {}
+  "plugins": {
+    "meshel.debug-dump": {
+      "name": "Debug Dump",
+      "description": "Lists exports of discord modules so the real method names can be read on device.",
+      "author": "Meshel1980 (https://github.com/Meshel1980)",
+      "icon": "MagicWandIcon",
+      "channels": { "latest": "0.0.1" },
+      "versions": {
+        "0.0.1": {
+          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.1.zip",
+          "sha256": "3b5e3681f371c4ee75c188589301510808925b7f50ac8e209f1dccd1bdce4399",
+          "size": 1369,
+          "dependencies": {
+            "valenced.api": { "version": ">=1 <2" },
+            "discord": { "version": "*" }
+          }
+        }
+      }
+    }
+  }
 }
