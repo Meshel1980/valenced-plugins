@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "meshel.account-switcher",
+  "name": "Account Switcher",
+  "description": "Adds an account button to the You bar. Tap to cycle to the next account. The You bar's buttons share width evenly.",
+  "author": "Meshel1980 (https://github.com/Meshel1980)",
+  "version": "1.0.0",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "discord": { "version": "*" }
+  },
+  "dist": { "script": "index.js" }
+}

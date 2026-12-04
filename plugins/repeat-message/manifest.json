@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "meshel.repeat-message",
+  "name": "Repeatedly Sending A Message",
+  "description": "Repeats a message you write. No slowmode: 0.2s interval. Slowmode: waits the channel's slowmode between sends.",
+  "author": "Meshel1980 (https://github.com/Meshel1980)",
+  "version": "1.0.0",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "discord": { "version": "*" }
+  },
+  "dist": { "script": "index.js" }
+}
