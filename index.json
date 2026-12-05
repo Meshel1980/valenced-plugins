@@ -22,7 +22,7 @@
         }
       }
     },
-    "meshel.debug-dump": {
+    "meshel.dump-exports": {
       "name": "Debug Dump",
       "description": "Lists exports of discord modules so the real method names can be read on device.",
       "author": "Meshel1980 (https://github.com/Meshel1980)",
@@ -30,9 +30,9 @@
       "channels": { "latest": "0.0.3" },
       "versions": {
         "0.0.3": {
-          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.3.zip",
-          "sha256": "c7ff9fda266aa9fd24f40f7b8617de814bc69ad63fa058641d83f59f5924877f",
-          "size": 1393,
+          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.dump-exports@0.0.3.zip",
+          "sha256": "0713c9203b761c2381671ec80dc47ad0bc03711d5a7b5814edc168abbbe51b54",
+          "size": 1394,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
