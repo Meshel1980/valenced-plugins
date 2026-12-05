@@ -29,19 +29,10 @@
       "icon": "MagicWandIcon",
       "channels": { "latest": "0.0.8" },
       "versions": {
-        "0.0.7": {
-          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.7.zip",
-          "sha256": "d106efed2eb1dd41692824a7755b99e1e4174752593f6138401d8452c28e7cfc",
-          "size": 1840,
-          "dependencies": {
-            "valenced.api": { "version": ">=1 <2" },
-            "discord": { "version": "*" }
-          }
-        },
         "0.0.8": {
           "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.8.zip",
-          "sha256": "69f5ca79a41b72aad267e38e0a249a869483f1875a97b3ace9438aade8a25509",
-          "size": 1854,
+          "sha256": "9fae8efe03b1c6c2902967eab42666deab426ad6e7954659bf8191de57e91f2d",
+          "size": 4455,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
