@@ -27,12 +27,12 @@
       "description": "Lists exports of discord modules so the real method names can be read on device.",
       "author": "Meshel1980 (https://github.com/Meshel1980)",
       "icon": "MagicWandIcon",
-      "channels": { "latest": "0.0.12" },
+      "channels": { "latest": "0.0.13" },
       "versions": {
-        "0.0.12": {
-          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.12.zip",
-          "sha256": "4a6264619b6fe2bc6a5da1b30660ed083263f52a1d8072b0521952bd5d812924",
-          "size": 2973,
+        "0.0.13": {
+          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.13.zip",
+          "sha256": "120eacd8dfc2430412c585d962a443765a9ebdb228fa90f608b7eca87c2b07a1",
+          "size": 2847,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
