@@ -31,8 +31,8 @@
       "versions": {
         "0.0.11": {
           "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.debug-dump@0.0.11.zip",
-          "sha256": "7d35a91d8395edd5a91b30da3c97b412a1b92faf3f3d8e3dbc9a48861b66a531",
-          "size": 9593,
+          "sha256": "fb2bb341b961584f7038a286ee1ab0e7664342b5df0722afeda7b3380573f669",
+          "size": 2957,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
