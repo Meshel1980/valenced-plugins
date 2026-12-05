@@ -4,6 +4,24 @@
   "description": "Plugins by Meshel1980",
   "icon": "CrownIcon",
   "plugins": {
+    "meshel.hello": {
+      "name": "Hello Test",
+      "description": "Empty test plugin. Used to check whether the repo loads.",
+      "author": "Meshel1980 (https://github.com/Meshel1980)",
+      "icon": "MagicWandIcon",
+      "channels": { "latest": "0.0.1" },
+      "versions": {
+        "0.0.1": {
+          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.hello@0.0.1.zip",
+          "sha256": "e86282535bf7ad282cc691c10c46d2d7aac5ed46f660d2771185ad20bec8692b",
+          "size": 538,
+          "dependencies": {
+            "valenced.api": { "version": ">=1 <2" },
+            "discord": { "version": "*" }
+          }
+        }
+      }
+    },
     "meshel.debug-dump": {
       "name": "Debug Dump",
       "description": "Lists exports of discord modules so the real method names can be read on device.",
