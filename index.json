@@ -39,24 +39,6 @@
           }
         }
       }
-    },
-    "meshel.send-probe": {
-      "name": "Send Probe",
-      "description": "Logs the argument shape of the send call. Read-only, does not change sends.",
-      "author": "Meshel1980 (https://github.com/Meshel1980)",
-      "icon": "MagicWandIcon",
-      "channels": { "latest": "0.0.1" },
-      "versions": {
-        "0.0.1": {
-          "url": "https://meshel1980.github.io/valenced-plugins/pool/meshel.send-probe@0.0.1.zip",
-          "sha256": "e554a2701fdc26cb16760c4b760e642a07020cff6dbf035d4421f164f22f7fd4",
-          "size": 1397,
-          "dependencies": {
-            "valenced.api": { "version": ">=1 <2" },
-            "discord": { "version": "*" }
-          }
-        }
-      }
     }
   }
 }
